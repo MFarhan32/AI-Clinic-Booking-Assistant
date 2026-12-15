@@ -1,0 +1,37 @@
+generator client {
+ provider = "prisma-client-js"
+ engineType = "client"
+}
+datasource db {
+ provider = "postgresql"
+ url = env("DATABASE_URL")
+}
+model Appointment {
+ id String @id @default(cuid())
+ doctor String
+ patient String
+ start String
+ status String @default("BOOKED")
+ reason String @default("")
+ version Int @default(0)
+}
+model Change {
+ id Int @id @default(autoincrement())
+ appointmentId String
+ doctor String
+ patient String
+ action String
+ oldStart String?
+ newStart String?
+ by String
+ time DateTime @default(now())
+}
+model Chat {
+ patient String @id
+ data Json
+ revision String @default(uuid())
+}
+model Setting {
+ id String @id
+ value String
+}

@@ -1,0 +1,49 @@
+{
+  "name": "shifacare",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "prisma generate && next build --webpack",
+    "start": "next start -H 0.0.0.0",
+    "db:init": "node --env-file-if-exists=.env prisma/init.mjs && node --env-file-if-exists=.env --import tsx prisma/seed.ts",
+    "db:reset": "node --env-file-if-exists=.env --import tsx prisma/seed.ts --reset",
+    "postinstall": "prisma generate",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.115",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@prisma/adapter-pg": "^6.19.3",
+    "@prisma/client": "^6.19.3",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "ai": "^5.0.299",
+    "autoprefixer": "^10.7.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "pg": "^8.23.1",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "prisma": "^6.19.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  }
+}

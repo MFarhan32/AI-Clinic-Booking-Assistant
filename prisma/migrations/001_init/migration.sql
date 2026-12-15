@@ -1,0 +1,12 @@
+CREATE TABLE "Appointment" (
+ id TEXT PRIMARY KEY, doctor TEXT NOT NULL, patient TEXT NOT NULL, start TEXT NOT NULL,
+ status TEXT NOT NULL DEFAULT 'BOOKED' CHECK(status IN ('BOOKED','CANCELLED')),
+ reason TEXT NOT NULL DEFAULT '', version INTEGER NOT NULL DEFAULT 0
+);
+CREATE UNIQUE INDEX one_active_visit ON "Appointment"(doctor,start) WHERE status='BOOKED';
+CREATE TABLE "Change" (
+ id SERIAL PRIMARY KEY, "appointmentId" TEXT NOT NULL, doctor TEXT NOT NULL, patient TEXT NOT NULL,
+ action TEXT NOT NULL, "oldStart" TEXT, "newStart" TEXT, "by" TEXT NOT NULL, time TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE "Chat" (patient TEXT PRIMARY KEY, data JSONB NOT NULL, revision TEXT NOT NULL);
+CREATE TABLE "Setting" (id TEXT PRIMARY KEY,value TEXT NOT NULL);
