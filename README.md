@@ -2,13 +2,19 @@
 
 A fictional appointment desk for the AI Clinic Booking Assistant challenge.
 
+
 | Submission field | Complete before publishing |
 |---|---|
 | Team ID and name | Chill CodeX |
+
 | University | Comsats Lahore |
+
 | Members | Muhammad Farhan |
-| Live URL | [paste public Heroku URL] |
-| Video | [paste public Google Drive URL] |
+
+| Live URL | https://shifacare-c06ddb2a6e20.herokuapp.com/ |
+
+| Video | https://drive.google.com/file/d/1eS9h0uePg7Tog37S43Poz8iwo67GS7Ch/view?usp=drive_link |
+
 | GitHub | https://github.com/MFarhan32/AI-Clinic-Booking-Assistant |
 
 ## Running locally

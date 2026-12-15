@@ -1,10 +1,16 @@
 Team ID:
 Team name: Chill CodeX
+
 University: COmsats Lahore
+
 Member 1: Muhammad Farhan
 Member 2: Zainab Hussain
 Member 3: Asna Ejaz
 Member 4: Bismah Akhtar
-Live demo:
-Google Drive video:
+
+
+Live demo: https://shifacare-c06ddb2a6e20.herokuapp.com/
+
+Google Drive video: https://drive.google.com/file/d/1eS9h0uePg7Tog37S43Poz8iwo67GS7Ch/view?usp=drive_link
+
 Public GitHub repository: https://github.com/MFarhan32/AI-Clinic-Booking-Assistant
